@@ -27,3 +27,11 @@ button {
 button:hover {
     background-color: #005f73;
 }
+.dark-mode {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.dark-mode header {
+    background-color: #2d5a2d;
+}
